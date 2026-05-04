@@ -1,5 +1,5 @@
 USER = nerc-images
-IMAGE_NAME = jupyter-pytorchv2.11-cuda
+IMAGE_NAME = adleo
 TAG = latest
 REGISTRY = quay.io/$(USER)
 LOCAL_IMAGE = localhost/$(IMAGE_NAME):$(TAG)
